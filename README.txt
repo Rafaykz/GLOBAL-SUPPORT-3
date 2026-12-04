@@ -1,4 +1,4 @@
-SOFTECH COMMUNICATIONS - Clean Bootstrap Website
+COMMUNICATION X - Clean Bootstrap Website
 ======================================
 
 Included pages:
